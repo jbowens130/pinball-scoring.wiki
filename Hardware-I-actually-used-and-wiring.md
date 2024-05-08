@@ -7,13 +7,13 @@ Originally, I wanted to use two LED matrix displays to display home and away sco
 This was done with an Arduino Uno, for other boards go check out Adafruit's tutorial: https://learn.adafruit.com/adafruit-3-5-color-320x480-tft-touchscreen-breakout/spi-wiring-and-test
 Pin Assignments are as follows (I don't have fritzing): 
 
-Vin to Arduino 5v
-GND to Ground
-CLK to Arduino 13
-MISO to Arduino 12
-MOSI to Arduino 11
-CS to Arduino 10
-C/D to Arduino 9
-RST to Arduino 8
+* Vin to Arduino 5v
+* GND to Ground
+* CLK to Arduino 13
+* MISO to Arduino 12
+* MOSI to Arduino 11
+* CS to Arduino 10
+* C/D to Arduino 9
+* RST to Arduino 8
 
 You can change CS, CD and RST if you want. These are just digital pins driving high and low. 
