@@ -2,7 +2,7 @@ Originally, I wanted to use two LED matrix displays to display home and away sco
 
 ![IMG_2701](https://github.com/jbowens130/pinball-scoring/assets/158515070/9da90167-a4ab-4acc-a075-05b4f28569e8)
 
-******TO USE THIS SCREEN IN SPI MODE, YOU NEED TO SOLDER THE IM2 JUMPER ON THE BACK OF THE BOARD CLOSED OR JUMP THE IM2 PIN TO THE 3Vo PIN ON THE SCREEN. DO NOT ACCIDENTALLY TIE THE IM2 PIN TO 5 VOLTS*******************************
+*****************TO USE THIS SCREEN IN SPI MODE, YOU NEED TO SOLDER THE IM2 JUMPER ON THE BACK OF THE BOARD CLOSED OR JUMP THE IM2 PIN TO THE 3Vo PIN ON THE SCREEN. DO NOT ACCIDENTALLY TIE THE IM2 PIN TO 5 VOLTS*******************************
 
 This was done with an Arduino Uno, for other boards go check out Adafruit's tutorial: https://learn.adafruit.com/adafruit-3-5-color-320x480-tft-touchscreen-breakout/spi-wiring-and-test
 Pin Assignments are as follows (I don't have fritzing): 
