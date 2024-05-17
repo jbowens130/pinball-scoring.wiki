@@ -1,3 +1,4 @@
 The display controller also handles scoring. To do this, there are counter variables and case statements that allow the display to show the proper output. To do this, we made a simple communication protocol that the display controller reads. This is set up with three digital pins. In the event of a single being hit, pin 2 goes high. In the event of a double, pin 3 goes high. In the event of a triple, pin 4 goes high. In the event of a homerun, pins 2 and 4 go high. This allows for simple communication that is not subject to interference from other electronics within the machine. 
+![image](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/7e2faf0b-b2db-40bc-8299-52e3c04fb10f)
 
 When doing any work with servo motors, I always run into interference to a certain degree. To make communication more reliable, I would recommend insulating the servos from the rest of the board, or making it a point to run your wires away from the servos.
