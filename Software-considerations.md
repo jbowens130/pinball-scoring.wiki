@@ -1,0 +1,1 @@
+The code included in this repository is all you need for this side of the project, but it must be in conjunction with another Arduino at the playfield. 
