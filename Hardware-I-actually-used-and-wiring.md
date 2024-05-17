@@ -27,4 +27,4 @@ For communication, you will need four wires.
 * Pin 2 on display Arduino goes to pin 2 on playfield Arduino
 * Pin 3 on display Arduino goes to pin 3 on playfield Arduino
 * Pin 4 on display Arduino goes to pin 4 on playfield Arduino
-**Last wire is a common ground, for this communication to work you must ground the Arduinos together. Run a wire from the ground on one Arduino to the ground on the other**
+* **Last wire is a common ground, for this communication to work you must ground the Arduinos together. Run a wire from the ground on one Arduino to the ground on the other**
