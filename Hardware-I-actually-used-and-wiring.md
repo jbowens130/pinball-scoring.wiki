@@ -18,6 +18,9 @@ Pin Assignments are as follows (I don't have fritzing):
 * RST to Arduino 8
 
 You can change CS, CD and RST if you want. These are just digital pins driving high and low. 
+This picture shows the correct pin headers for SPI communication.
+![IMG_2727](https://github.com/jbowens130/pinball-scoring/assets/158515070/f36eaec6-cff9-48d3-ad90-2ee1cffc9a01)
+
 
 For mounting, I just cut a section out of the cardboard with a hobby knife, it gave a snug fit. 
 ![IMG_2699](https://github.com/jbowens130/pinball-scoring/assets/158515070/ba8037e2-9369-427f-b527-3381302f30b3)
