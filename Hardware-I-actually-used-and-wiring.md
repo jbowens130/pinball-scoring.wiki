@@ -23,3 +23,8 @@ For mounting, I just cut a section out of the cardboard with a hobby knife, it g
 ![IMG_2699](https://github.com/jbowens130/pinball-scoring/assets/158515070/ba8037e2-9369-427f-b527-3381302f30b3)
 
 
+For communication, you will need four wires. 
+* Pin 2 on display Arduino goes to pin 2 on playfield Arduino
+* Pin 3 on display Arduino goes to pin 3 on playfield Arduino
+* Pin 4 on display Arduino goes to pin 4 on playfield Arduino
+**Last wire is a common ground, for this communication to work you must ground the Arduinos together. Run a wire from the ground on one Arduino to the ground on the other**
