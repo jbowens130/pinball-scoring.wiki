@@ -31,3 +31,8 @@ For communication, you will need four wires.
 * Pin 3 on display Arduino goes to pin 3 on playfield Arduino
 * Pin 4 on display Arduino goes to pin 4 on playfield Arduino
 * **Last wire is a common ground, for this communication to work you must ground the Arduinos together. Run a wire from the ground on one Arduino to the ground on the other**
+
+The final product will look like this: 
+
+https://github.com/jbowens130/pinball-scoring/assets/158515070/e5490fee-e4d0-4b6f-9057-2b8cf372da0d
+
