@@ -1,2 +1,3 @@
-* The code included in this repository is all you need for this side of the project, but it must be in conjunction with another Arduino at the playfield. You will need external libraries that can be found in the readme. 
+* The code included in this repository is all you need for this side of the project, but it must be in conjunction with another Arduino at the playfield. You will need external libraries that can be found here.
+
 * Delays were a hang up for a while, the delays are crucial for a couple reasons. Mainly, the playfield Arduino has a habit of sending a state for longer than necessary. Delays on this end keep the display from becoming bogged down by constant transmission. You can tweak them to experiment, but the delays in the software are what we found to work best. 
